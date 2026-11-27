@@ -1,0 +1,29 @@
+{
+  "name": "hospital-management-system",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Multi-Tenant Hospital Management System",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:backend": "npm run dev --workspace=@hms/backend-api",
+    "dev:patient": "npm run dev --workspace=@hms/patient-portal",
+    "dev:super-admin": "npm run dev --workspace=@hms/super-admin",
+    "dev:hospital-admin": "npm run dev --workspace=@hms/hospital-admin",
+    "dev:doctor": "npm run dev --workspace=@hms/doctor-panel",
+    "dev:staff": "npm run dev --workspace=@hms/staff-panel",
+    "dev:all": "concurrently -k -n \"BACKEND,PATIENT,SUPER_ADMIN,HOSP_ADMIN,DOCTOR,STAFF\" -c \"blue,green,magenta,yellow,cyan,gray\" \"npm run dev:backend\" \"npm run dev:patient\" \"npm run dev:super-admin\" \"npm run dev:hospital-admin\" \"npm run dev:doctor\" \"npm run dev:staff\"",
+    "build:all": "npm run build --workspaces --if-present",
+    "migrate": "node apps/backend-api/src/database/migrate.js",
+    "seed": "node apps/backend-api/src/database/seed.js",
+    "test:db": "npm run test:db --workspace=@hms/backend-api"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
+
+
