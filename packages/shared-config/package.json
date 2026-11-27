@@ -1,0 +1,16 @@
+{
+  "name": "@hms/shared-config",
+  "version": "1.0.0",
+  "description": "Shared configuration constants and port mappings for Hospital Management System",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./ports": "./src/ports.js",
+    "./constants": "./src/constants.js"
+  },
+  "scripts": {
+    "test": "node -e \"import('./src/index.js').then(()=>console.log('@hms/shared-config loaded successfully'))\""
+  }
+}
+

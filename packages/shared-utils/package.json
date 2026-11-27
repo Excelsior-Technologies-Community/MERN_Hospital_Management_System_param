@@ -1,0 +1,14 @@
+{
+  "name": "@hms/shared-utils",
+  "version": "1.0.0",
+  "description": "Shared utility helpers for Hospital Management System",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node -e \"import('./src/index.js').then(()=>console.log('@hms/shared-utils loaded successfully'))\""
+  }
+}
+
