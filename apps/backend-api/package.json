@@ -1,0 +1,25 @@
+{
+  "name": "@hms/backend-api",
+  "version": "1.0.0",
+  "description": "Central Multi-Tenant Backend API for Hospital Management System",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js",
+    "test:db": "node src/database/testConnection.js"
+  },
+  "dependencies": {
+    "@hms/shared-config": "*",
+    "@hms/shared-utils": "*",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.5.0",
+    "mysql2": "^3.11.5",
+    "nodemailer": "^10.6.0",
+    "razorpay": "^2.9.8"
+  }
+}
